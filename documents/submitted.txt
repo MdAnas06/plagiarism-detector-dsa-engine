@@ -1,0 +1,4 @@
+Machine learning is a part of artificial intelligence that allows systems to learn from data.
+It is widely used in recommendation engines, image recognition, and NLP tasks.
+Algorithms such as linear regression and decision trees are the base of machine learning.
+Data preprocessing is very important before training a model.

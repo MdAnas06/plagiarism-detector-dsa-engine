@@ -1,0 +1,4 @@
+Machine learning is a branch of artificial intelligence that enables systems to learn from data.
+It is widely used in recommendation systems, image recognition, and natural language processing.
+Algorithms like linear regression and decision trees form the foundation of machine learning.
+Data preprocessing is an important step before training any model.

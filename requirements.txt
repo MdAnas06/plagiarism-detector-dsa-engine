@@ -1,0 +1,2 @@
+# No heavy dependencies required
+# Only standard Python libraries used
